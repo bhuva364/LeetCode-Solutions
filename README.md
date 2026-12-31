@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0459-repeated-substring-pattern) |
 | [0556-next-greater-element-iii](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0556-next-greater-element-iii) |
+| [0784-letter-case-permutation](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0784-letter-case-permutation) |
 | [1189-maximum-number-of-balloons](https://github.com/bhuva364/LeetCode-Solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/bhuva364/LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/bhuva364/LeetCode-Solutions/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
@@ -423,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0342-power-of-four) |
+| [0784-letter-case-permutation](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0784-letter-case-permutation) |
 ## String Matching
 |  |
 | ------- |
@@ -580,4 +582,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0216-combination-sum-iii) |
+| [0784-letter-case-permutation](https://github.com/bhuva364/LeetCode-Solutions/tree/master/0784-letter-case-permutation) |
 <!---LeetCode Topics End-->
